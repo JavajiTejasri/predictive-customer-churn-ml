@@ -24,6 +24,11 @@
 - Author
 
 ---
+## 🔗 GitHub Repository
+
+**Repository Link:**
+
+https://github.com/JavajiTejasri/predictive-customer-churn-ml
 
 # 🚀 Project Overview
 
