@@ -268,88 +268,92 @@ notebooks/customer_churn_analysis.ipynb
 Run all notebook cells.
 
 ---
----
 
 # 📷 Project Visualizations
 
 ## Contract Type vs Churn
 
-![Contract vs Churn](images/contract_vs_churn.png)
+![Contract vs Churn](contract_vs_churn.png)
 
 ---
 
 ## Gender vs Churn
 
-![Gender vs Churn](images/gender_vs_churn.png)
+![Gender vs Churn](gender_vs_churn.png)
 
 ---
 
 ## Internet Service vs Churn
 
-![Internet vs Churn](images/internet_vs_churn.png)
+![Internet vs Churn](internet_vs_churn.png)
 
 ---
 
 ## Monthly Charges Distribution
 
-![Monthly Charges](images/monthlycharges_distribution.png)
+![Monthly Charges](monthlycharges_distribution.png)
 
 ---
 
 ## Payment Method vs Churn
 
-![Payment Method](images/payment_method_vs_churn.png)
+![Payment Method](payment_method_vs_churn.png)
 
 ---
 
 ## Senior Citizen vs Churn
 
-![Senior Citizen](images/seniorcitizen_vs_churn.png)
+![Senior Citizen](seniorcitizen_vs_churn.png)
 
 ---
 
 ## Tenure Distribution
 
-![Tenure Distribution](images/tenure_distribution.png)
+![Tenure Distribution](tenure_distribution.png)
 
 ---
 
 ## Correlation Heatmap
 
-![Correlation Heatmap](images/correlation_heatmap.png)
+![Correlation Heatmap](correlation_heatmap.png)
 
 ---
 
 ## Logistic Regression Confusion Matrix
 
-![Logistic Confusion Matrix](images/logistic_confusion_matrix.png)
+![Logistic Confusion Matrix](logistic_confusion_matrix.png)
 
 ---
 
 ## Logistic Regression ROC Curve
 
-![Logistic ROC Curve](images/logistic_roc_curve.png)
+![Logistic ROC Curve](logistic_roc_curve.png)
 
 ---
 
 ## XGBoost Confusion Matrix
 
-![XGBoost Confusion Matrix](images/xgboost_confusion_matrix.png)
+![XGBoost Confusion Matrix](xgboost_confusion_matrix.png)
 
 ---
 
 ## XGBoost ROC Curve
 
-![XGBoost ROC Curve](images/xgboost_roc_curve.png)
+![XGBoost ROC Curve](xgboost_roc_curve.png)
 
 ---
 
 ## SHAP Summary Plot
 
-![SHAP Summary](images/shap_summary.png)
+![SHAP Summary](shap_summary.png)
 
 ---
 
+## SHAP Feature Importance
+
+![SHAP Bar](shap_bar.png)
+
+---
 ## SHAP Feature Importance
 
 ![SHAP Bar](images/shap_bar.png)
